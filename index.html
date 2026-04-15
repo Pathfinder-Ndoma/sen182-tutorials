@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Veritas University - Student Records</title>
+    <style>
+      /* 1. Basic Table Layout */
+      table {
+        width: 100%;
+        border-collapse: collapse; /* Removes gaps between borders */
+        font-family: Arial, sans-serif;
+        margin: 20px 0;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.1); /* Adds a subtle depth */
+      }
+
+      /* 2. Borders and Padding */
+      table, th, td {
+        border: 1px solid #ddd;
+      }
+
+      th, td {
+        padding: 12px 15px; /* Comfortable spacing */
+        text-align: left;
+      }
+
+      /* 3. Header Styling */
+      thead {
+        background-color: #004a99; /* University Blue */
+        color: white;
+      }
+
+      /* 4. Zebra Stripes (Alternating Row Colors) */
+      tbody tr:nth-child(even) {
+        background-color: #f9f9f9;
+      }
+
+      /* 5. Hover Effect */
+      tbody tr:hover {
+        background-color: #f1f1f1;
+        cursor: pointer;
+      }
+
+      /* 6. First Column Width (as requested previously) */
+      th:first-child, td:first-child {
+        width: 40%; 
+      }
+    </style>
+</head>
+<body>
+
+  <h2>University Student Records</h2>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Student Name</th>
+        <th>Major</th>
+        <th>Student Email</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Alex Rivera</td>
+        <td>Computer Science</td>
+        <td>alex.r@veritas.edu</td>
+      </tr>
+      <tr>
+        <td>Jordan Smith</td>
+        <td>Mechanical Engineering</td>
+        <td>j.smith@veritas.edu</td>
+      </tr>
+      <tr>
+        <td>Sam Taylor</td>
+        <td>Digital Arts</td>
+        <td>staylor@veritas.edu</td>
+      </tr>
+      <tr>
+        <td>Maria Garcia</td>
+        <td>Physics</td>
+        <td>m.garcia@veritas.edu</td>
+      </tr>
+      <tr>
+        <td>Liam Chen</td>
+        <td>Business Admin</td>
+        <td>l.chen@veritas.edu</td>
+      </tr>
+    </tbody>
+  </table>    
+
+</body>
+</html>
+
+
